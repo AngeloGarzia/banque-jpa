@@ -14,7 +14,6 @@ public class Virement extends Operation {
     public String getBeneficiaire() {
         return beneficiaire;
     }
-
     public void setBeneficiaire(String beneficiaire) {
         this.beneficiaire = beneficiaire;
     }
